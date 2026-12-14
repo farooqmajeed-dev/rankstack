@@ -1,0 +1,485 @@
+@import "tailwindcss";
+
+:root {
+  /* Raw Light & Dark palette tokens */
+  --bg-light: #f8fafc;
+  --bg-dark: #070b14;
+
+  --surface-light: rgba(255, 255, 255, 0.84);
+  --surface-dark: rgba(15, 23, 42, 0.72);
+
+  --surface-elevated-light: #ffffff;
+  --surface-elevated-dark: #0f172a;
+
+  --surface-subtle-light: #f1f5f9;
+  --surface-subtle-dark: rgba(30, 41, 59, 0.55);
+
+  --border-light: rgba(15, 23, 42, 0.11);
+  --border-dark: rgba(148, 163, 184, 0.16);
+
+  --border-strong-light: rgba(2, 132, 199, 0.35);
+  --border-strong-dark: rgba(56, 189, 248, 0.38);
+
+  --text-light: #0f172a;
+  --text-dark: #f8fafc;
+
+  --muted-light: #475569;
+  --muted-dark: #94a3b8;
+
+  --brand-cyan-light: #0284c7;
+  --brand-cyan-dark: #38bdf8;
+
+  --brand-indigo-light: #4f46e5;
+  --brand-indigo-dark: #818cf8;
+
+  --success-light: #059669;
+  --success-dark: #34d399;
+
+  /* Fallback defaults for older browsers */
+  --bg: var(--bg-light);
+  --surface: var(--surface-light);
+  --surface-elevated: var(--surface-elevated-light);
+  --surface-subtle: var(--surface-subtle-light);
+  --border-color: var(--border-light);
+  --border-strong: var(--border-strong-light);
+  --fg: var(--text-light);
+  --muted: var(--muted-light);
+  --brand-cyan: var(--brand-cyan-light);
+  --brand-indigo: var(--brand-indigo-light);
+  --brand-success: var(--success-light);
+
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+    --bg: var(--bg-dark);
+    --surface: var(--surface-dark);
+    --surface-elevated: var(--surface-elevated-dark);
+    --surface-subtle: var(--surface-subtle-dark);
+    --border-color: var(--border-dark);
+    --border-strong: var(--border-strong-dark);
+    --fg: var(--text-dark);
+    --muted: var(--muted-dark);
+    --brand-cyan: var(--brand-cyan-dark);
+    --brand-indigo: var(--brand-indigo-dark);
+    --brand-success: var(--success-dark);
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+    --bg: var(--bg-light);
+    --surface: var(--surface-light);
+    --surface-elevated: var(--surface-elevated-light);
+    --surface-subtle: var(--surface-subtle-light);
+    --border-color: var(--border-light);
+    --border-strong: var(--border-strong-light);
+    --fg: var(--text-light);
+    --muted: var(--muted-light);
+    --brand-cyan: var(--brand-cyan-light);
+    --brand-indigo: var(--brand-indigo-light);
+    --brand-success: var(--success-light);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    --bg: var(--bg-dark);
+    --surface: var(--surface-dark);
+    --surface-elevated: var(--surface-elevated-dark);
+    --surface-subtle: var(--surface-subtle-dark);
+    --border-color: var(--border-dark);
+    --border-strong: var(--border-strong-dark);
+    --fg: var(--text-dark);
+    --muted: var(--muted-dark);
+    --brand-cyan: var(--brand-cyan-dark);
+    --brand-indigo: var(--brand-indigo-dark);
+    --brand-success: var(--success-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --bg: light-dark(var(--bg-light), var(--bg-dark));
+    --surface: light-dark(var(--surface-light), var(--surface-dark));
+    --surface-elevated: light-dark(var(--surface-elevated-light), var(--surface-elevated-dark));
+    --surface-subtle: light-dark(var(--surface-subtle-light), var(--surface-subtle-dark));
+    --border-color: light-dark(var(--border-light), var(--border-dark));
+    --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+    --fg: light-dark(var(--text-light), var(--text-dark));
+    --muted: light-dark(var(--muted-light), var(--muted-dark));
+    --brand-cyan: light-dark(var(--brand-cyan-light), var(--brand-cyan-dark));
+    --brand-indigo: light-dark(var(--brand-indigo-light), var(--brand-indigo-dark));
+    --brand-success: light-dark(var(--success-light), var(--success-dark));
+    scrollbar-color: light-dark(#94a3b8, #475569) light-dark(#f1f5f9, #0b1120);
+  }
+
+  accent-color: var(--brand-cyan);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display), var(--font-inter), system-ui, sans-serif;
+}
+
+.font-editorial {
+  font-family: var(--font-serif-editorial), Georgia, serif;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono-code), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Signature Obsidian Cinema Hero Theater (Luxury Deep Dark Contrast in both Light & Dark themes) */
+.hero-obsidian-stage {
+  color-scheme: dark;
+  background-color: #040711;
+  color: #f8fafc;
+  background-image:
+    radial-gradient(ellipse 68% 55% at 50% -8%, rgba(56, 189, 248, 0.28), transparent 68%),
+    radial-gradient(ellipse 52% 48% at 82% 28%, rgba(129, 140, 248, 0.22), transparent 65%),
+    radial-gradient(ellipse 48% 45% at 18% 35%, rgba(16, 185, 129, 0.14), transparent 65%);
+  box-shadow:
+    0 32px 90px -20px rgba(2, 6, 23, 0.55),
+    0 0 0 1px rgba(148, 163, 184, 0.16) inset;
+}
+
+.hero-star-grid {
+  background-image: radial-gradient(rgba(226, 232, 240, 0.16) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(ellipse 75% 65% at 50% 35%, black 15%, transparent 82%);
+}
+
+/* Animated Conic Light Beam Card Frame */
+@property --beam-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes spin-beam {
+  to {
+    --beam-angle: 360deg;
+  }
+}
+
+.glow-beam-frame {
+  position: relative;
+  border-radius: 1.75rem;
+  padding: 1.5px;
+  background: conic-gradient(
+    from var(--beam-angle),
+    rgba(56, 189, 248, 0.12) 0%,
+    rgba(56, 189, 248, 0.85) 18%,
+    rgba(129, 140, 248, 0.9) 32%,
+    rgba(52, 211, 153, 0.75) 45%,
+    rgba(148, 163, 184, 0.12) 60%,
+    rgba(56, 189, 248, 0.12) 100%
+  );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .glow-beam-frame {
+    animation: spin-beam 8s linear infinite;
+  }
+}
+
+/* Radar Pulse Rings */
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.88);
+    opacity: 0.65;
+  }
+  70% {
+    transform: scale(1.22);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.22);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-radar-ring {
+    animation: radar-pulse 3.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  }
+}
+
+/* Glassmorphic surface utility */
+.glass-panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border-color);
+  backdrop-filter: blur(14px);
+}
+
+.glass-panel-elevated {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-color);
+}
+
+.brand-gradient-text {
+  background: linear-gradient(135deg, var(--brand-cyan) 0%, var(--brand-indigo) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-gradient-bg {
+  background: linear-gradient(135deg, #0284c7 0%, #4f46e5 100%);
+}
+
+/* Accessible tab indicator driven directly by aria-selected (WCAG 1.4.1 shape + color) */
+[role="tab"] {
+  position: relative;
+}
+
+[role="tab"][aria-selected="true"] {
+  color: var(--brand-cyan);
+  background-color: var(--surface-elevated);
+  border-color: var(--border-strong);
+}
+
+[role="tab"][aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0.75rem 0;
+  border-block-end: 3px solid var(--brand-cyan);
+  border-radius: 999px;
+}
+
+/* Responsive comparison table with container queries & sticky headers */
+.comparison-table-region {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border-radius: 1rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--surface);
+}
+
+.comparison-table-region table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.comparison-table-region thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background-color: var(--surface-elevated);
+}
+
+.comparison-table-region tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background-color: var(--surface-elevated);
+}
+
+@container (width < 680px) {
+  .comparison-table-region table,
+  .comparison-table-region thead,
+  .comparison-table-region tbody,
+  .comparison-table-region tr,
+  .comparison-table-region th,
+  .comparison-table-region td {
+    display: block;
+  }
+
+  .comparison-table-region thead {
+    display: none;
+  }
+
+  .comparison-table-region tbody tr {
+    border-block-end: 1px solid var(--border-color);
+    padding: 1rem;
+  }
+
+  .comparison-table-region tbody tr:last-child {
+    border-block-end: none;
+  }
+
+  .comparison-table-region tbody th {
+    position: static;
+    background: transparent;
+    padding: 0 0 0.65rem 0;
+    font-size: 1rem;
+    border-block-end: 1px dashed var(--border-color);
+    margin-block-end: 0.65rem;
+  }
+
+  .comparison-table-region tbody td {
+    padding: 0.45rem 0;
+    border: none;
+  }
+
+  .comparison-table-region tbody td::before {
+    content: attr(data-col-label) ": ";
+    font-weight: 700;
+    color: var(--fg);
+    display: block;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-block-end: 0.15rem;
+  }
+}
+
+/* Native form validation polish (:user-invalid only after user interaction) */
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+  border-color: #ef4444 !important;
+}
+
+/* Focus visibility (skip inner command-bar text input whose parent pill displays focus) */
+:focus-visible:not(.command-input-clean) {
+  outline: 2px solid var(--brand-cyan);
+  outline-offset: 2px;
+}
+
+.command-input-clean:focus,
+.command-input-clean:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Top Scroll Progress Indicator (Native CSS Scroll-Driven Animation) */
+.scroll-progress-bar {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 60;
+  background: linear-gradient(90deg, var(--brand-cyan) 0%, var(--brand-indigo) 55%, var(--brand-success) 100%);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes rankstack-scroll-progress {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    .scroll-progress-bar {
+      animation: rankstack-scroll-progress auto linear;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+/* Architectural Dot Matrix & Radial Stage Lighting (replaces generic square graph paper) */
+.studio-dot-stage {
+  background-image: radial-gradient(
+    color-mix(in oklab, var(--fg) 14%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 26px 26px;
+  mask-image: radial-gradient(ellipse 85% 65% at 50% 42%, black 25%, transparent 88%);
+}
+
+@keyframes pulse-beam {
+  0% {
+    stroke-dashoffset: 240;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-beam {
+    stroke-dasharray: 10 14;
+    animation: pulse-beam 7s linear infinite;
+  }
+}
+
+/* Mouse-tracked spotlight card highlight */
+[data-spotlight] {
+  position: relative;
+  overflow: hidden;
+  --spot-x: 50%;
+  --spot-y: 50%;
+}
+
+[data-spotlight]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  background: radial-gradient(
+    420px circle at var(--spot-x) var(--spot-y),
+    color-mix(in oklab, var(--brand-cyan) 14%, transparent),
+    transparent 65%
+  );
+}
+
+[data-spotlight]:hover::before {
+  opacity: 1;
+}
+
+/* Developer Code Window forced dark theme for authentic IDE aesthetic */
+.ide-surface {
+  color-scheme: dark;
+  background: linear-gradient(160deg, #0b1120 0%, #070b14 100%);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  color: #e2e8f0;
+  box-shadow:
+    0 24px 60px -15px rgba(2, 6, 23, 0.65),
+    0 0 0 1px rgba(148, 163, 184, 0.08) inset;
+}
+
+/* Tech Marquee Track */
+@keyframes rankstack-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .marquee-track[data-paused="false"] {
+    animation: rankstack-marquee 34s linear infinite;
+  }
+
+  .marquee-track[data-paused="false"]:hover {
+    animation-play-state: paused;
+  }
+}
+

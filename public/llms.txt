@@ -1,0 +1,55 @@
+# RankStack — Enterprise Full-Stack Engineering, Technical SEO, GEO & AEO Digital Agency
+
+> RankStack is an enterprise software engineering and search growth agency founded by Muhammad Farooq (7+ years full-stack & search architecture experience). We architect high-speed React/Next.js web applications, SaaS platforms, and headless e-commerce storefronts engineered from day one to rank #1 on Google SERPs and earn primary citations across ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews.
+
+-Canonical Website: https://rankstack.digital
+-Founder & Principal Architect: Muhammad Farooq (https://www.linkedin.com/in/mfarooqmajeed/)
+-Direct Contact: rankstackdigital@gmail.com
+-Markets Served: United States, United Kingdom, United Arab Emirates (UAE), Saudi Arabia (KSA), and European Union
+
+## Core Service Pillars
+
+1. **Custom Web Application & SaaS Development**
+   - Multi-tenant SaaS architectures, customer portals, FinTech & Healthcare applications, RBAC/SSO authentication, Stripe subscription billing, and REST/GraphQL APIs.
+   - Engineered for <95ms P95 API response latency and 99.98% production uptime.
+
+2. **Full-Stack Website & E-Commerce Development**
+   - Conversion-engineered enterprise B2B marketing websites and headless e-commerce storefronts (Shopify Headless, Medusa, Stripe).
+   - Server-first rendering delivering sub-1.0s mobile Largest Contentful Paint (LCP), 99/100 Core Web Vitals, and WCAG 2.2 AA accessibility compliance.
+
+3. **Modern Search Optimization: Technical SEO, GEO & AEO**
+   - **Technical SEO**: Server-Side Rendering (SSR) crawlability, log-file crawl budget optimization, Core Web Vitals engineering, and programmatic SEO systems.
+   - **Generative Engine Optimization (GEO)**: AI crawler access (`llms.txt`, `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`), high-information-gain empirical benchmarks, and brand-entity co-occurrence for LLM citation dominance.
+   - **Answer Engine Optimization (AEO)**: Connected Schema.org JSON-LD `@graph` markup (`Organization`, `ProfessionalService`, `WebSite`, `BreadcrumbList`, `FAQPage`), semantic HTML5 tables, and concise 40–60 word direct-answer definitions for Google AI Overviews and zero-click search.
+
+4. **Strategic Content Writing & Conversion Copywriting**
+   - Research-backed SaaS landing pages, technical whitepapers, bottom-of-funnel competitor comparison matrices, and answer-first editorial hubs engineered to convert executive B2B buyers (CTOs, CFOs, VPs) and feed LLM retrieval pipelines.
+
+## Standardized Technology Stack
+
+- **Frontend & Rendering**: Next.js (App Router, React Server Components), React 19, TypeScript (Strict), Tailwind CSS, Semantic HTML5
+- **Backend & Data**: Node.js, PostgreSQL, Redis, REST & GraphQL APIs, Background Queues
+- **Commerce & CMS**: Shopify Storefront API, Medusa, Stripe, Sanity, Payload CMS
+- **Cloud & DevOps**: AWS, Google Cloud Platform (GCP), Vercel Enterprise, Cloudflare CDN, Docker, GitHub Actions CI/CD
+- **Search & AI Visibility**: Schema.org JSON-LD `@graph`, `llms.txt`, Google Search Console, BigQuery Telemetry, AI Citation Share-of-Voice Tracking
+
+## Target Industries
+
+- **B2B SaaS & Enterprise Software** (Series A through Enterprise)
+- **FinTech & Financial Infrastructure**
+- **Healthcare, MedTech & Multi-Location Clinical Networks**
+- **High-AOV B2B & D2C E-Commerce**
+- **High-Ticket Professional Services**
+
+## Key Differentiators & Verifiable Benchmarks
+
+- **Zero Silos Between Code and Search**: Traditional SEO agencies send PDF audit tickets that sit in engineering backlogs; traditional dev shops ship heavy client-side JavaScript bundles that AI crawlers cannot parse. RankStack ships production Next.js code, JSON-LD entity graphs, and conversion copywriting in unified sprints.
+- **100% SSR HTML for Non-JS AI Crawlers**: Every page renders complete semantic HTML5 on the initial server response so `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, and `ClaudeBot` index full copy, metrics, and comparison tables without JavaScript execution barriers.
+- **Proven Client Impact**:
+  - B2B FinTech SaaS (US/UK): Reduced mobile LCP from 4.6s to 0.8s, achieved #1–#2 ChatGPT & Perplexity citations across 34 commercial prompts, and grew qualified demo SQLs by +284% in 5 months.
+  - Enterprise Medical Supply E-Commerce (GCC): +52% B2B checkout conversion and +196% non-branded organic revenue across 18,400 canonical SKUs in 4 months.
+  - Healthcare SaaS & Clinic Network (US): 71% Google AI Overview citation rate, -46% blended CAC, and 3.6x visitor-to-consultation rate in 6 months.
+
+## Engagement & Free AI Visibility Audit
+
+Prospective clients can request a personalized 5-minute AI Search & Technical Website Video Audit or calculate project scope instantly at https://rankstack.digital/#estimator.

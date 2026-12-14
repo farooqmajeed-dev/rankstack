@@ -162,7 +162,7 @@ export async function POST(request: Request) {
 
     const htmlBody = buildLeadHtmlEmail(leadRecord);
 
-    // 2. Direct Gmail SMTP Delivery via Nodemailer -> sends straight to mfarooqmajeedr@gmail.com!
+    // 2. Direct Gmail SMTP Delivery via Nodemailer -> sends straight to LEAD_RECEIVER_EMAIL
     const smtpUser = process.env.SMTP_USER?.trim();
     const smtpPass = process.env.SMTP_APP_PASSWORD?.replace(/\s+/g, "");
     let emailDispatched = false;

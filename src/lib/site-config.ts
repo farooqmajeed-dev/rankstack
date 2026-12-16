@@ -2,7 +2,7 @@ export const SITE_CONFIG = {
   name: "RankStack",
   legalName: "RankStack Digital Engineering & AI Search Agency",
   tagline: "Enterprise Full-Stack Engineering, Technical SEO, GEO & AEO Growth Agency",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://rankstack.digital",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://rankstack-mu.vercel.app",
   logo: "/rankstack-logo.jpg",
   founder: {
     name: "Muhammad Farooq",
